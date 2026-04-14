@@ -25,3 +25,7 @@ test "fuzz example" {
     };
     try std.testing.fuzz(Context{}, Context.testOne, .{});
 }
+
+test "nothing" {
+    try std.testing.expectEqual(1,1);
+}
